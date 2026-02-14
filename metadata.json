@@ -1,0 +1,5 @@
+{
+  "name": "JDIET ENTC Attendance Manager",
+  "description": "A comprehensive mobile-first attendance management system for JDIET College ENTC department, featuring student/subject management, attendance recording, and Excel reports.",
+  "requestFramePermissions": []
+}
